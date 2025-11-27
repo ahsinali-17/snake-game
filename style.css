@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(27, 26, 26);
+    color: whitesmoke;
+    width: 100vw;
+    height: 100vh;
+}
+.game{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+}
+.title{
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+.info{
+    display: flex;
+    justify-content: space-between;
+}
+.sub-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    font-size: 1.2rem;
+    border: 2px solid whitesmoke;
+    padding: 6px;
+    border-radius: 5%;
+}
+.board{
+    margin: 20px auto;
+    width: 100%;
+    height: 100%;
+    border: 2px solid whitesmoke;
+    position: relative;
+    flex-grow: 1;
+    display: grid;
+    grid-template-rows: repeat(auto-fill, minmax(50px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
+}
+.block{
+    border: 1px solid rgb(215, 203, 203);
+}
+.fill{
+    background-color: rgb(136, 255, 127);
+}
+.food{
+    background-color: rgb(255, 94, 94);
+}
+.head{
+    background-color: brown;
+}
